@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surat Cinta Sayang</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@400;600&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="landing">
+        <div class="heart-btn-container">
+            <button id="startBtn" class="heart-button">
+                <span class="heart-icon">❤️</span>
+                <span class="heart-text">Pencet Aku Sayang</span>
+            </button>
+            <p class="click-hint">Sentuh hati ini untuk mulai...</p>
+        </div>
+    </div>
+
+    <div id="content" class="hidden">
+        <div class="background-animation" id="hearts-container"></div>
+
+        <div class="main-container">
+            <header>
+                <div class="photo-section">
+                    <div class="polaroid" id="p1">
+                        <img src="foto/WhatsApp Image 2026-04-07 at 12.12.02.jpeg" alt="Foto Sayang 1"
+                            onerror="this.src='https://via.placeholder.com/400x500?text=Foto+1+Di+Sini'">
+                        <div class="caption">Kesayanganku ✨</div>
+                    </div>
+                    <div class="polaroid" id="p2">
+                        <img src="foto/WhatsApp Image 2026-04-06 at 08.32.23.jpeg" alt="Foto Sayang 2"
+                            onerror="this.src='https://via.placeholder.com/400x500?text=Foto+2+Di+Sini'">
+                        <div class="caption">Selamanya ❤️</div>
+                    </div>
+                </div>
+            </header>
+
+            <article class="message-card">
+                <div id="typing-text" class="text-content"></div>
+            </article>
+
+            <footer>
+                <div class="music-control">
+                    <span id="song-title">🎵 You & I - One Direction</span>
+                    <audio id="bgMusic" loop>
+                        <source src="You & I - One Direction (Lyrics).mp3" type="audio/mpeg">
+                        Situs tidak mendukung tag audio.
+                    </audio>
+                </div>
+                <div class="forever-badge">Kita Selamanya 💍</div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
