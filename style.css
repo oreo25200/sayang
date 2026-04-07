@@ -287,6 +287,10 @@ footer {
         margin-bottom: 30px;
     }
 
+    .message-card::before {
+        display: none;
+    }
+
     .text-content {
         font-size: 1rem;
         line-height: 1.6;
